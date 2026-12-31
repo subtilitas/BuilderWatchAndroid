@@ -20,7 +20,11 @@ plate of about 175 x 145 mm.
 | links 1 to 4, tapering | 2 each | 21.3 to 18.6 wide, 12.0 x 4.0 |
 | link 5 | 9 | 18.0 x 12.0 x 4.0 |
 
-Not stated yet: material, print settings, screws, link pins, battery size and the licence of the design.
+Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Creative Commons Attribution,
+NonCommercial, ShareAlike), Julian Wingert. It covers the case file and the picture of its parts. See
+[cases/LICENSE.md](../cases/LICENSE.md).
+
+Not stated yet: material, print settings, screws, link pins and battery size.
 
 The maker of the board publishes its outline as
 [STEP and DXF files](https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43/tree/main/hardware/mechanical).
