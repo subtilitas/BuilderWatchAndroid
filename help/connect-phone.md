@@ -1,7 +1,8 @@
 # Connect a phone
 
-The Android app Builder Clock needs Android 8.0 or newer and a 64-bit processor. It is not on Google Play yet. It has not
-run on a real phone.
+The Android app Builder Clock needs Android 8.0 or newer and a 64-bit processor. It is not on Google Play yet. It has
+run on multiple phones and has written the firmware to four of the five boards: ES3C28P, JC3248W535,
+ESP32-S3-Touch-AMOLED-1.43 and ESP32-S3-Touch-LCD-7.
 
 | Way | For | Needs |
 |---|---|---|
