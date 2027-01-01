@@ -1,6 +1,6 @@
 # Privacy policy for the Android app Builder Clock
 
-Publisher: subtilitas. Contact: [issues](https://github.com/subtilitas/BuilderWatchAndroid/issues).
+Publisher: Julian Wingert, in Google Play under the name "UV Software". Contact: [issues](https://github.com/subtilitas/BuilderWatchAndroid/issues).
 
 The app collects no data, stores no personal data and sends no data to the publisher or to anyone else. It has no
 permission to use the internet. It has no accounts, no advertising and no usage statistics.
