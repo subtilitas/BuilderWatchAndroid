@@ -7,7 +7,7 @@ Builder Clock is an animated clock for small ESP32 touch displays. A builder reb
 | Page | Content |
 |---|---|
 | [Connect a phone](help/connect-phone.md) | install the firmware over USB (Universal Serial Bus), update over Bluetooth, set up Wi-Fi |
-| [Cases](help/cases.md) | 3D-printed case for the round display |
+| [Cases](help/cases.md) | 3D-printed cases for the round display and the 7 inch display |
 | [Privacy](privacy.md) | what the Android app does with data |
 
 The Builder clock face comes from Sulphon OS by Ishaan (Sulphon), MIT licence.
